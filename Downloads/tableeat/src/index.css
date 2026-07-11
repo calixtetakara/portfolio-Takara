@@ -1,0 +1,71 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --color-brand-red: #C1442E;
+  --color-brand-red-dark: #8F2F1E;
+  --color-brand-orange: #D98C3D;
+  --color-brand-yellow: #E7B968;
+  --color-brand-dark: #1B211D;
+  --color-brand-charcoal: #232A24;
+  --color-brand-cream: #FBF6EE;
+  --color-brand-paper: #FFFDF9;
+  --color-brand-basil: #4C7A54;
+  --color-kitchen-bg: #20261F;
+  --color-kitchen-card: #2B322B;
+  --color-kitchen-border: #3A423A;
+
+  --font-display: 'Poppins', sans-serif;
+  --font-body: 'Poppins', sans-serif;
+  --font-ticket: 'Poppins', sans-serif;
+}
+
+* {
+  -webkit-tap-highlight-color: transparent;
+}
+
+body {
+  font-family: var(--font-body);
+  background: var(--color-brand-cream);
+}
+
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+::-webkit-scrollbar-thumb {
+  background: rgba(0,0,0,0.15);
+  border-radius: 8px;
+}
+
+.no-scrollbar {
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+}
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
+@keyframes fade-up {
+  from { opacity: 0; transform: translateY(14px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+.animate-fade-up {
+  animation: fade-up 0.5s cubic-bezier(0.16, 1, 0.3, 1) both;
+}
+
+@keyframes ticket-in {
+  from { opacity: 0; transform: translateY(10px) scale(0.97); }
+  to { opacity: 1; transform: translateY(0) scale(1); }
+}
+.animate-ticket-in {
+  animation: ticket-in 0.35s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+@keyframes soft-pulse {
+  0%, 100% { opacity: 0.75; }
+  50% { opacity: 1; }
+}
+.animate-soft-pulse {
+  animation: soft-pulse 2.2s ease-in-out infinite;
+}
